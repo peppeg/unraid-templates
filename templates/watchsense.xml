@@ -21,13 +21,16 @@ All data stays on your server in one SQLite file plus the key that encrypts save
   <ExtraSearchTerms>tv series shows recommendations netflix prime stremio trakt tmdb llm ai ollama</ExtraSearchTerms>
   <Requires>A free TMDB API key (themoviedb.org) and an OpenAI-compatible LLM endpoint, cloud or local (e.g. Ollama). Both can be set in Settings after the first start.</Requires>
   <Changes>
+### 1.1.2
+- Netflix: sync and bookmarklet work again with the new viewing history page (netflix.com/settings/viewed); each sync now reads everything since the last one instead of the latest 20 views.
+
 ### 1.1.1
 - Error messages follow the app language (English or Italian); server logs in English.
 
 ### 1.1.0
 - PUID/PGID support: at startup the container gives /app/data to PUID:PGID (99:100 on Unraid) and then drops root.
   </Changes>
-  <Date>2026-10-22</Date>
+  <Date>2026-12-01</Date>
   <License>MIT</License>
   <Screenshot>https://raw.githubusercontent.com/peppeg/watchsense/main/docs/screenshots/en/home.webp</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/peppeg/watchsense/main/docs/screenshots/en/recommendations.webp</Screenshot>
